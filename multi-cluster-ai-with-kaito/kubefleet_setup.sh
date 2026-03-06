@@ -72,8 +72,6 @@ function install_kubefleet_member_agent() {
         --set config.memberClusterName=$1 \
         --set logVerbosity=5 \
         --set namespace=fleet-system \
-        --set enableV1Alpha1APIs=false \
-        --set enableV1Beta1APIs=true \
         --set propertyProvider=$PROPERTY_PROVIDER
 }
 
