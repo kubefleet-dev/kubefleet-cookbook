@@ -20,6 +20,13 @@ KubeFleet is a sandbox project of the [Cloud Native Computing Foundation (CNCF)]
   * Kubernetes Gateway API with Inference Extension, for enabling self-hosted LLM query traffic;
   * KubeFleet, for managing KAITO, Istio, and Kubernetes Gateway API resources across clusters.
 
+* [Auto-approval for KubeFleet staged updates based on workload health metrics](/approval-request-metric-collector)
+
+    This tutorial demonstrates how to automate KubeFleet's staged-rollout approval gates using a custom controller
+    that watches workload health metrics from Prometheus. It introduces three CRDs (`MetricCollectorReport`,
+    `ClusterStagedWorkloadTracker`, `StagedWorkloadTracker`) and walks through both cluster-scoped
+    (`ClusterStagedUpdateRun`) and namespace-scoped (`StagedUpdateRun`) flows.
+
 ## Contributing
 
 Help us make the KubeFleet cookbook better! To get started, see the [KubeFleet Cookbook Contributing Guide](CONTRIBUTING.md).
@@ -27,8 +34,8 @@ Help us make the KubeFleet cookbook better! To get started, see the [KubeFleet C
 ## Issues and Feedback
 
 If you have any questions or concerns about the KubeFleet cookbook, any of its hosted tutorials, or this repository itself,
-please raise a [GitHub issue](https://github.com/kubefleet-dev/cookbook/issues). You may also want to
-[join the discussions](https://github.com/kubefleet-dev/cookbook/discussions).
+please raise a [GitHub issue](https://github.com/kubefleet-dev/kubefleet-cookbook/issues). You may also want to
+[join the discussions](https://github.com/kubefleet-dev/kubefleet-cookbook/discussions).
 
 ---
 
