@@ -3,7 +3,7 @@ name: metric-collector
 description: MetricCollector for Kubernetes Fleet - Collects workload health metrics and reports to hub cluster
 type: application
 version: 0.1.0
-appVersion: "latest"
+appVersion: "v0.1.0"
 keywords:
   - kubernetes
   - fleet

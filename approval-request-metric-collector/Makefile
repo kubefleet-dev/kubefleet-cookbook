@@ -2,7 +2,7 @@
 
 # Image settings
 REGISTRY ?=
-TAG ?= latest
+TAG ?= v0.1.0
 
 # Build settings
 GOOS ?= $(shell go env GOOS)

@@ -5,7 +5,7 @@
 image:
   repository: approval-request-controller
   pullPolicy: IfNotPresent
-  tag: "latest"
+  tag: "v0.1.0"
 
 imagePullSecrets: []
 nameOverride: ""

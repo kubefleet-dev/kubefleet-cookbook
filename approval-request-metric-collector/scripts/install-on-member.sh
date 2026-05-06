@@ -25,7 +25,7 @@ HUB_CLUSTER="$2"
 MEMBER_CLUSTERS=("${@:3}")
 MEMBER_NAMESPACE="default"
 PROMETHEUS_URL="http://prometheus.test-ns:9090"
-IMAGE_TAG="${IMAGE_TAG:-latest}"
+IMAGE_TAG="${IMAGE_TAG:-v0.1.0}"
 METRIC_COLLECTOR_IMAGE="metric-collector"
 METRIC_APP_IMAGE="metric-app"
 

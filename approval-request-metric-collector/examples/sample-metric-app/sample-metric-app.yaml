@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
       - name: metric-app
-        image: your-registry.example.com/metric-app:latest
+        image: your-registry.example.com/metric-app:v0.1.0
         imagePullPolicy: Always
         env:
         - name: WORKLOAD_KIND
