@@ -22,7 +22,7 @@ fi
 REGISTRY="$1"
 HUB_CLUSTER="$2"
 IMAGE_NAME="approval-request-controller"
-IMAGE_TAG="${IMAGE_TAG:-latest}"
+IMAGE_TAG="${IMAGE_TAG:-v0.1.0}"
 NAMESPACE="approval-system"
 CHART_NAME="approval-request-controller"
 

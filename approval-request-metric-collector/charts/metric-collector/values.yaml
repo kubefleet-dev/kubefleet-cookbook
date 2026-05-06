@@ -6,13 +6,13 @@
 image:
   repository: metric-collector
   pullPolicy: IfNotPresent
-  tag: "latest"
+  tag: "v0.1.0"
 
 # Metric app image configuration (used in sample deployments)
 metricApp:
   image:
     repository: metric-app
-    tag: "latest"
+    tag: "v0.1.0"
 
 imagePullSecrets: []
 nameOverride: ""

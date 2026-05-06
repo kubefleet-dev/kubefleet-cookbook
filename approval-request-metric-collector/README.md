@@ -122,7 +122,7 @@ Export your registry URL and tag variables:
 
 ```bash
 export REGISTRY="your-registry.example.com"
-export TAG="latest"
+export TAG="v0.1.0"
 
 cd approval-request-metric-collector
 ```
