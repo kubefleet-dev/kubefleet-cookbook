@@ -2,7 +2,7 @@
 
 This tutorial demonstrates how to use the Approval Request Controller and Metric Collector with KubeFleet for automated staged rollout approvals based on workload health metrics.
 
-> **Note:** This tutorial is self-contained and provides all the steps needed to get started. For additional context on KubeFleet's staged update functionality, you can optionally refer to the [Staged Update How-To Guide](https://github.com/Azure/fleet/blob/main/docs/howtos/staged-update.md).
+> **Note:** This tutorial is self-contained and provides all the steps needed to get started. For additional context on KubeFleet's staged update functionality, you can optionally refer to the [Staged Update How-To Guide](https://kubefleet.dev/docs/how-tos/staged-update/).
 
 ## Overview
 
@@ -657,4 +657,4 @@ kubectl get metriccollectorreport -A
 
 - [Approval Request Controller README](./approval-request-controller/README.md)
 - [Metric Collector README](./metric-collector/README.md)
-- [KubeFleet Documentation](https://github.com/Azure/kubefleet)
+- [KubeFleet Documentation](https://github.com/kubefleet-dev/kubefleet)

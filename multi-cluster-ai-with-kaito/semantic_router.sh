@@ -7,7 +7,7 @@ function set_up_semantic_router() {
         --namespace vllm-semantic-router-system \
         --create-namespace \
         --set namespace.create=false \
-        charts/semantic-router.tgz
+        ../charts/semantic-router
     
     cat <<EOF | kubectl apply -f -
 apiVersion: networking.istio.io/v1alpha3
