@@ -1,0 +1,12 @@
+# Code owners for the KubeFleet cookbook.
+#
+# This file controls which GitHub user(s) are auto-requested as reviewers
+# when a pull request modifies matching files. See
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-security/customizing-your-repository/about-code-owners
+# for syntax.
+#
+# The cookbook follows the same maintainer set as the upstream KubeFleet
+# project. See https://github.com/kubefleet-dev/kubefleet/blob/main/MAINTAINERS.md
+# for the canonical list. Update this file when the maintainer roster changes.
+
+* @ryanzhang-oss @zhiying-lin @michaelawyu @weng271190436 @ytimocin @serbrech @sjwaight

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: KubeFleet community discussions
+    url: https://github.com/kubefleet-dev/kubefleet-cookbook/discussions
+    about: Ask a question or share feedback about the cookbook.
+  - name: KubeFleet upstream
+    url: https://github.com/kubefleet-dev/kubefleet/issues
+    about: Report bugs or propose features for KubeFleet itself, not the cookbook samples.
